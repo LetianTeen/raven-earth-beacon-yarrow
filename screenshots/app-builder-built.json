@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "伏特夜 VOLTA · 2027.04.17 广州",
+      "hasCanvas": false,
+      "bodyTextLen": 1261,
+      "bodyTextHash": "7ba2bf72c5a319bf6832e0551153fd1d0ea40b26c9a29066f40bb4cc9e2e0f74",
+      "bodyTextPrefix": "VOLTA 倒计时 日程 嘉宾 票档 场地 报名 报名 VOLTA 伏特夜 电力与网络，只开一夜。 四个演讲，一场圆桌，一个只收",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "伏特夜 VOLTA · 2027.04.17 广州",
+      "hasCanvas": false,
+      "bodyTextLen": 1261,
+      "bodyTextHash": "3ebf2dd67be7d3225e86c4c137a1acfff33d021fbd31a03f1d999c837dcc0a9e",
+      "bodyTextPrefix": "VOLTA 报名 倒计时 日程 嘉宾 票档 场地 报名 VOLTA 伏特夜 电力与网络，只开一夜。 四个演讲，一场圆桌，一个只收",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}

@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #141414;
+  --color-cream: #efe7d6;
+  --color-paper: #f7f1e4;
+  --color-vermilion: #c41200;
+  --color-chartreuse: #c6f000;
+  --color-muted: #5c564c;
+  --color-line: #d8d0bf;
+  --font-sans: "Noto Sans SC", "Noto Sans CJK SC", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", "Noto Sans SC", ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-chartreuse);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-vermilion);
+    outline-offset: 2px;
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: volt-marquee 36s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes volt-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}
+
+#countdown,
+#schedule,
+#speakers,
+#tickets,
+#venue,
+#rsvp {
+  scroll-margin-top: 7.25rem;
+}
+
+@media (min-width: 64rem) {
+  #countdown,
+  #schedule,
+  #speakers,
+  #tickets,
+  #venue,
+  #rsvp {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+.nav-scroll {
+  scrollbar-width: none;
+}
+
+.nav-scroll::-webkit-scrollbar {
+  display: none;
+}
